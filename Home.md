@@ -1,0 +1,1 @@
+Gdrive is a node.js app that synchronizes local folders with your google drive folders (upload and/or download)
